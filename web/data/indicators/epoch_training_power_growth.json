@@ -6,9 +6,9 @@
  "band_input": "metric:training_power_doubling_days",
  "band_rationale": "Normal = doubling no faster than yearly (grid-connection pace); fast = every 230 days or less (3x a year, the pace a runaway buildout needs). Between is emerging.",
  "band_value": {
-  "as_of": "2026-10-15",
-  "high": 718.870429380521,
-  "low": 295.6210073162752,
+  "as_of": "2026-11-05",
+  "high": 636.1912153346346,
+  "low": 285.9493315135095,
   "obs_ids": [
    "0064d6a330f0ca94",
    "0345be86776a534d",
@@ -35,6 +35,7 @@
    "27530e86781b288e",
    "27d7f9fd8896b341",
    "2871a41a075256ee",
+   "29e4ae4f8f7e9230",
    "2b3cc5146659de6b",
    "2c4b837d77b3d596",
    "2c6de7b534e32ca1",
@@ -220,6 +221,7 @@
    "f638f77154c70476",
    "f7951bfbd34d9149",
    "f8ad95b861cd846c",
+   "f96fc17593a0f364",
    "fa3994405bd8d64a",
    "fa9b7c84b860c708",
    "fc0df7d399ecbab2",
@@ -228,21 +230,21 @@
    "ff96cf7424de5ba4"
   ],
   "unit": "days",
-  "value": 418.9551390503601
+  "value": 394.5568891022072
  },
  "bucket_id": "methods",
  "cadence_expected": "monthly",
  "chart": {
   "bands": [
    {
-    "height": 27.0,
+    "height": 8.75,
     "name": "normal",
     "y": 0.0
    },
    {
-    "height": 46.0,
+    "height": 57.5,
     "name": "fast",
-    "y": 54.0
+    "y": 42.5
    }
   ],
   "change": null,
@@ -263,19 +265,19 @@
   "x": {
    "ticks": [
     {
-     "label": "Sep 2026",
+     "label": "Oct 2026",
      "minor": false,
-     "x": 4.17
-    },
-    {
-     "label": "Oct",
-     "minor": false,
-     "x": 35.42
+     "x": 13.54
     },
     {
      "label": "Nov",
      "minor": false,
-     "x": 67.71
+     "x": 45.83
+    },
+    {
+     "label": "Dec",
+     "minor": false,
+     "x": 77.08
     }
    ]
   },
@@ -289,22 +291,18 @@
     },
     {
      "label": "100",
-     "y": 80.0
+     "y": 75.0
     },
     {
      "label": "200",
-     "y": 60.0
+     "y": 50.0
     },
     {
      "label": "300",
-     "y": 40.0
+     "y": 25.0
     },
     {
      "label": "400",
-     "y": 20.0
-    },
-    {
-     "label": "500",
      "y": 0.0
     }
    ],
@@ -327,7 +325,7 @@
  "confidence_basis": {
   "best_tier": 6,
   "grade": "C",
-  "n_observations": 216,
+  "n_observations": 218,
   "sources": [
    "Epoch AI notable and frontier models"
   ],
@@ -350,15 +348,15 @@
  "definition": "Doubling time of notable models' estimated training power draw, fitted log-linearly from 2020 on Epoch's notable-model table. Derived metric training_power_doubling_days.",
  "derived": [
   {
-   "as_of_date": "2026-10-15",
-   "computed_at": "2026-11-04T14:43:43.916983Z",
+   "as_of_date": "2026-11-05",
+   "computed_at": "2026-12-12T04:36:50.990954Z",
    "dims": {
-    "aic": "340.5",
-    "n": "171",
-    "r2": "0.116"
+    "aic": "344.0",
+    "n": "173",
+    "r2": "0.135"
    },
    "formula_version": "1",
-   "id": "a5883ff06ea4a1a2",
+   "id": "6d843fcb2323befa",
    "input_observation_ids": [
     "0064d6a330f0ca94",
     "0345be86776a534d",
@@ -385,6 +383,7 @@
     "27530e86781b288e",
     "27d7f9fd8896b341",
     "2871a41a075256ee",
+    "29e4ae4f8f7e9230",
     "2b3cc5146659de6b",
     "2c4b837d77b3d596",
     "2c6de7b534e32ca1",
@@ -570,6 +569,7 @@
     "f638f77154c70476",
     "f7951bfbd34d9149",
     "f8ad95b861cd846c",
+    "f96fc17593a0f364",
     "fa3994405bd8d64a",
     "fa9b7c84b860c708",
     "fc0df7d399ecbab2",
@@ -604,6 +604,7 @@
     "27530e86781b288e",
     "27d7f9fd8896b341",
     "2871a41a075256ee",
+    "29e4ae4f8f7e9230",
     "2b3cc5146659de6b",
     "2c4b837d77b3d596",
     "2c6de7b534e32ca1",
@@ -789,6 +790,7 @@
     "f638f77154c70476",
     "f7951bfbd34d9149",
     "f8ad95b861cd846c",
+    "f96fc17593a0f364",
     "fa3994405bd8d64a",
     "fa9b7c84b860c708",
     "fc0df7d399ecbab2",
@@ -796,9 +798,9 @@
     "ff8a3cc4d316d6d2",
     "ff96cf7424de5ba4"
    ],
-   "value": 418.9551390503601,
-   "value_high": 718.870429380521,
-   "value_low": 295.6210073162752
+   "value": 394.5568891022072,
+   "value_high": 636.1912153346346,
+   "value_low": 285.9493315135095
   }
  ],
  "direction": null,
@@ -815,12 +817,12 @@
  "grade": "C",
  "id": "epoch_training_power_growth",
  "latest": {
-  "as_of": "2026-10-15",
-  "derived_id": "a5883ff06ea4a1a2",
+  "as_of": "2026-11-05",
+  "derived_id": "6d843fcb2323befa",
   "dims": {
-   "aic": "340.5",
-   "n": "171",
-   "r2": "0.116"
+   "aic": "344.0",
+   "n": "173",
+   "r2": "0.135"
   },
   "obs_ids": [
    "0064d6a330f0ca94",
@@ -848,6 +850,7 @@
    "27530e86781b288e",
    "27d7f9fd8896b341",
    "2871a41a075256ee",
+   "29e4ae4f8f7e9230",
    "2b3cc5146659de6b",
    "2c4b837d77b3d596",
    "2c6de7b534e32ca1",
@@ -1033,6 +1036,7 @@
    "f638f77154c70476",
    "f7951bfbd34d9149",
    "f8ad95b861cd846c",
+   "f96fc17593a0f364",
    "fa3994405bd8d64a",
    "fa9b7c84b860c708",
    "fc0df7d399ecbab2",
@@ -1041,13 +1045,13 @@
    "ff96cf7424de5ba4"
   ],
   "unit": "days",
-  "value": 418.9551390503601
+  "value": 394.5568891022072
  },
  "layer_id": "compute_physical",
  "leading_lagging": "leading",
  "metric": "training_power_doubling_days",
  "metric_dims": {},
- "n_observations": 216,
+ "n_observations": 218,
  "name": "Training power draw growth (doubling time)",
  "normal_band": {
   "hi": null,
@@ -1057,14 +1061,14 @@
  "pending": null,
  "points": [
   {
-   "as_of": "2026-10-15",
-   "derived_id": "a5883ff06ea4a1a2",
+   "as_of": "2026-11-05",
+   "derived_id": "6d843fcb2323befa",
    "dims": {
-    "aic": "340.5",
-    "n": "171",
-    "r2": "0.116"
+    "aic": "344.0",
+    "n": "173",
+    "r2": "0.135"
    },
-   "href": "#d-a5883ff06ea4a1a2",
+   "href": "#d-6d843fcb2323befa",
    "obs_ids": [
     "0064d6a330f0ca94",
     "0345be86776a534d",
@@ -1091,6 +1095,7 @@
     "27530e86781b288e",
     "27d7f9fd8896b341",
     "2871a41a075256ee",
+    "29e4ae4f8f7e9230",
     "2b3cc5146659de6b",
     "2c4b837d77b3d596",
     "2c6de7b534e32ca1",
@@ -1276,6 +1281,7 @@
     "f638f77154c70476",
     "f7951bfbd34d9149",
     "f8ad95b861cd846c",
+    "f96fc17593a0f364",
     "fa3994405bd8d64a",
     "fa9b7c84b860c708",
     "fc0df7d399ecbab2",
@@ -1285,9 +1291,9 @@
    ],
    "stamp": "estimate",
    "unit": "days",
-   "value": 418.9551390503601,
+   "value": 394.5568891022072,
    "x": 50.0,
-   "y": 16.21
+   "y": 1.36
   }
  ],
  "prediction_rows": [
