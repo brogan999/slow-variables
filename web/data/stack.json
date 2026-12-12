@@ -26,11 +26,11 @@
        "latest": {
         "as_of": "2026-09-26",
         "obs_ids": [
-         "cbc4c2611c710139"
+         "198ee2c135dbde25"
         ],
-        "series_key": "sec_seg.amd.data_center.operating_income.q",
+        "series_key": "sec_seg.amd.data_center.revenue.q",
         "unit": "USD",
-        "value": 2882000000.0,
+        "value": 8546000000.0,
         "value_text": null
        },
        "led_by": [],
@@ -844,13 +844,13 @@
        "is_primary": true,
        "kind": "company",
        "latest": {
-        "as_of": "2026-09-18",
+        "as_of": "2026-10-25",
         "obs_ids": [
-         "183c92485e6bd518"
+         "5689aeff9630e4b6"
         ],
-        "series_key": "circular.nvidia_nscale.contract_usd.pt",
+        "series_key": "sec_seg.nvda.compute_networking.operating_income.q",
         "unit": "USD",
-        "value": 1200000000.0,
+        "value": 75336000000.0,
         "value_text": null
        },
        "led_by": [],
@@ -1368,30 +1368,33 @@
        "grade": "A",
        "id": "semis_rent_concentration",
        "latest": {
-        "as_of": "2026-07-26",
-        "derived_id": "d9c06c46e007b738",
+        "as_of": "2026-10-25",
+        "derived_id": "f82cf1e2d2d5c206",
         "dims": {
          "entity": "nvda"
         },
         "obs_ids": [
-         "096e4fb1ab0f7baf",
-         "924a29d474713fc2"
+         "58871a679ec56be5",
+         "b6e55b08f8fec8c0"
         ],
         "unit": "share",
-        "value": 0.7497531723844068
+        "value": 0.748213114188046
        },
        "layer_id": "compute_physical",
        "leading_lagging": "lagging",
-       "n_observations": 144,
+       "n_observations": 146,
        "name": "Rent concentration in semiconductors",
-       "pending": null,
+       "pending": {
+        "new_status": "unclear",
+        "since": "2026-12-12"
+       },
        "published": true,
        "source_cluster": "semis_filings",
        "spark": {
-        "d": "M1.0,12.8 L5.1,12.5 L9.2,11.8 L13.3,11.3 L17.3,11.1 L21.4,10.9 L25.5,10.8 L29.6,26.0 L33.7,19.1 L37.8,12.3 L41.9,11.4 L46.0,7.7 L50.0,5.0 L54.1,3.6 L58.2,2.0 L62.3,4.2 L66.4,4.6 L70.5,5.7 L74.6,14.3 L78.7,6.1 L82.7,5.4 L86.8,4.3 L90.9,4.4 L95.0,4.3",
+        "d": "M1.0,12.5 L5.1,11.8 L9.2,11.3 L13.3,11.1 L17.3,10.9 L21.4,10.8 L25.5,26.0 L29.6,19.1 L33.7,12.3 L37.8,11.4 L41.9,7.7 L46.0,5.0 L50.0,3.6 L54.1,2.0 L58.2,4.2 L62.3,4.6 L66.4,5.7 L70.5,14.3 L74.6,6.1 L78.7,5.4 L82.7,4.3 L86.8,4.4 L90.9,4.3 L95.0,4.4",
         "end": [
          95.0,
-         4.3
+         4.4
         ]
        },
        "stale_as_of": null,
@@ -1518,30 +1521,30 @@
        "grade": "A",
        "id": "semis_hhi",
        "latest": {
-        "as_of": "2026-06-30",
-        "derived_id": "f67404bbdcc6149e",
+        "as_of": "2026-09-30",
+        "derived_id": "2824b290438b1962",
         "dims": {
          "layer_id": "compute_semis"
         },
         "obs_ids": [
-         "005d040fe4b816e0",
-         "8f2976e4d50caea9"
+         "198ee2c135dbde25",
+         "f7c7c90adf7a2454"
         ],
         "unit": "index",
-        "value": 0.8695102791386691
+        "value": 0.8636791707013733
        },
        "layer_id": "compute_physical",
        "leading_lagging": "leading",
-       "n_observations": 24,
+       "n_observations": 26,
        "name": "Concentration among covered chip filers (HHI)",
        "pending": null,
        "published": true,
        "source_cluster": "semis_filings",
        "spark": {
-        "d": "M1.0,26.0 L9.5,11.6 L18.1,11.5 L26.6,12.9 L35.2,15.2 L43.7,13.1 L52.3,8.4 L60.8,3.2 L69.4,5.3 L77.9,5.8 L86.5,2.5 L95.0,2.0",
+        "d": "M1.0,26.0 L8.8,11.6 L16.7,11.5 L24.5,12.9 L32.3,15.2 L40.2,13.1 L48.0,8.4 L55.8,3.2 L63.7,5.3 L71.5,5.8 L79.3,2.5 L87.2,2.0 L95.0,3.4",
         "end": [
          95.0,
-         2.0
+         3.4
         ]
        },
        "stale_as_of": null,
@@ -1608,11 +1611,11 @@
        "id": "perf_per_dollar_growth",
        "latest": {
         "as_of": "2026-08-02",
-        "derived_id": "fc0eae291f2e0f7d",
+        "derived_id": "f54981969302d0cb",
         "dims": {
-         "aic": "-7.9",
-         "n": "21",
-         "r2": "0.361"
+         "aic": "-9.1",
+         "n": "22",
+         "r2": "0.360"
         },
         "obs_ids": [
          "022d95069a720995",
@@ -1632,6 +1635,7 @@
          "54b6367999be3a4e",
          "57af1c5c84145f14",
          "5898dc9a94fcb72e",
+         "5b8ff7d664d68b9b",
          "5f67abf56d5838f5",
          "6b3967693d44ccb4",
          "6ba82593402f9cc4",
@@ -1646,6 +1650,7 @@
          "981ea76b815308e5",
          "a1a57bcef19f5af8",
          "a24fedb2c340a66c",
+         "a3a28ef6f3c10416",
          "af053555458a0c2f",
          "bf00b162da411612",
          "c5d37dff46af5583",
@@ -1659,11 +1664,11 @@
          "f6102c632d05f6d2"
         ],
         "unit": "days",
-        "value": 1331.08748273312
+        "value": 1323.024042190824
        },
        "layer_id": "compute_physical",
        "leading_lagging": "leading",
-       "n_observations": 42,
+       "n_observations": 44,
        "name": "Hardware price-performance growth (doubling time)",
        "pending": null,
        "published": true,
@@ -1704,11 +1709,11 @@
        "latest": {
         "as_of": "2026-09-30",
         "obs_ids": [
-         "1956dd2b78a1c92f"
+         "863f74abe6325878"
         ],
-        "series_key": "sec_seg.googl.cloud.operating_income.q",
+        "series_key": "sec_seg.googl.cloud.revenue.q",
         "unit": "USD",
-        "value": 11121000000.0,
+        "value": 30709000000.0,
         "value_text": null
        },
        "led_by": [],
@@ -1884,13 +1889,13 @@
        "is_primary": true,
        "kind": "company",
        "latest": {
-        "as_of": "2026-06-30",
+        "as_of": "2026-09-30",
         "obs_ids": [
-         "76768dbc53148c08"
+         "97a24ab78cc28994"
         ],
-        "series_key": "sec.crwv.net_income.q",
+        "series_key": "sec.crwv.cost_of_revenue.q",
         "unit": "USD",
-        "value": -626000000.0,
+        "value": 1183000000.0,
         "value_text": null
        },
        "led_by": [],
@@ -2313,11 +2318,11 @@
        "latest": {
         "as_of": "2026-08-31",
         "obs_ids": [
-         "8f8ad7e3256240f6"
+         "6737bdaaf17d3189"
         ],
-        "series_key": "sec.orcl.net_income.q",
-        "unit": "USD",
-        "value": 4760000000.0,
+        "series_key": "sec.orcl.diluted_shares.q",
+        "unit": "shares",
+        "value": 3000000000.0,
         "value_text": null
        },
        "led_by": [],
@@ -2798,11 +2803,11 @@
        "latest": {
         "as_of": "2026-09-30",
         "obs_ids": [
-         "08742bcabe14efea"
+         "0c6b15e786d592b7"
         ],
-        "series_key": "sec.meta.net_income.q",
+        "series_key": "sec.meta.cost_of_revenue.q",
         "unit": "USD",
-        "value": 9860000000.0,
+        "value": 13369000000.0,
         "value_text": null
        },
        "led_by": [],
@@ -2930,7 +2935,7 @@
        },
        "layer_id": "compute_physical",
        "leading_lagging": "leading",
-       "n_observations": 76,
+       "n_observations": 77,
        "name": "Cloud backlog (remaining performance obligations)",
        "pending": null,
        "published": true,
@@ -3058,6 +3063,7 @@
          "29221e0928c0242d",
          "32e64259c1e4e50d",
          "416fff663e911055",
+         "49f1eab9fb61bd77",
          "4dc8ee6d073b8430",
          "5ce5a318c280a584",
          "6012e72e8105bfc4",
@@ -3066,7 +3072,6 @@
          "708d2e6055986e42",
          "74e0788446cea555",
          "7593873dac7002c0",
-         "76d9d169a90543e5",
          "8065a41f15722c18",
          "87dd71d5670d0873",
          "8b365444d28ae498",
@@ -3089,7 +3094,7 @@
          "fe6b2adb2eebca5a"
         ],
         "unit": "ratio",
-        "value": 4.383500380614057
+        "value": 4.2227756049865555
        },
        "layer_id": "compute_physical",
        "leading_lagging": "leading",
@@ -3099,7 +3104,7 @@
        "published": true,
        "source_cluster": null,
        "spark": {
-        "d": "M1.0,4.5 L14.4,2.0 L27.9,6.4 L41.3,6.7 L54.7,21.2 L68.1,21.7 L81.6,23.9 L95.0,26.0",
+        "d": "M1.0,4.5 L14.4,2.0 L27.9,6.3 L41.3,6.6 L54.7,20.8 L68.1,21.3 L81.6,23.4 L95.0,26.0",
         "end": [
          95.0,
          26.0
@@ -3199,31 +3204,31 @@
        "grade": "B",
        "id": "gpu_rental_price_per_hour",
        "latest": {
-        "as_of": "2026-10-26",
+        "as_of": "2026-11-30",
         "disputed": false,
         "grade": "B",
         "high": null,
         "low": null,
         "obs_ids": [
-         "82d13988719ef2c8"
+         "57b47cdb8cb7da5d"
         ],
         "series_key": "getdeploying.nvidia_h100.on_demand_median_usd_per_gpu_hour.w",
         "subject": "nvidia_h100",
         "unit": "USD",
-        "value": 3.85
+        "value": 4.0781
        },
        "layer_id": "compute_physical",
        "leading_lagging": "leading",
-       "n_observations": 174,
+       "n_observations": 189,
        "name": "GPU rental price per hour",
        "pending": null,
        "published": true,
        "source_cluster": null,
        "spark": {
-        "d": "M1.0,23.6 L5.1,24.6 L9.2,22.0 L13.3,25.4 L17.3,24.6 L21.4,26.0 L25.5,23.3 L29.6,21.0 L33.7,23.0 L37.8,21.0 L41.9,18.8 L46.0,16.1 L50.0,15.3 L54.1,16.1 L58.2,17.0 L62.3,18.2 L66.4,17.0 L70.5,18.0 L74.6,16.6 L78.7,14.8 L82.7,13.1 L86.8,5.6 L90.9,2.0 L95.0,4.7",
+        "d": "M1.0,26.0 L5.1,23.5 L9.2,21.4 L13.3,23.2 L17.3,21.4 L21.4,19.3 L25.5,16.8 L29.6,16.1 L33.7,16.8 L37.8,17.7 L41.9,18.8 L46.0,17.7 L50.0,18.6 L54.1,17.3 L58.2,15.6 L62.3,14.0 L66.4,7.1 L70.5,3.8 L74.6,6.2 L78.7,3.8 L82.7,2.0 L86.8,2.6 L90.9,2.0 L95.0,2.2",
         "end": [
          95.0,
-         4.7
+         2.2
         ]
        },
        "stale_as_of": null,
@@ -3897,13 +3902,13 @@
        "is_primary": true,
        "kind": "company",
        "latest": {
-        "as_of": "2026-06-30",
+        "as_of": "2026-09-30",
         "obs_ids": [
-         "f82da4e5822127b8"
+         "f491a5f5beec53e8"
         ],
-        "series_key": "sec.core_scientific.net_income.q",
+        "series_key": "sec.core_scientific.capex.9m",
         "unit": "USD",
-        "value": -1155310000.0,
+        "value": 1494979000.0,
         "value_text": null
        },
        "led_by": [],
@@ -4638,13 +4643,13 @@
        "is_primary": true,
        "kind": "company",
        "latest": {
-        "as_of": "2026-08-03",
+        "as_of": "2026-09-30",
         "obs_ids": [
-         "10244490f9d1100b"
+         "b3f5496f2550c73d"
         ],
-        "series_key": "formd.iren.amount_sold_usd.pt",
+        "series_key": "sec.iren.da.q",
         "unit": "USD",
-        "value": 464866211.0,
+        "value": 148000000.0,
         "value_text": null
        },
        "led_by": [],
@@ -4952,13 +4957,13 @@
        "is_primary": true,
        "kind": "company",
        "latest": {
-        "as_of": "2026-06-30",
+        "as_of": "2026-09-30",
         "obs_ids": [
-         "37458542870fe34d"
+         "59784bdcf4d3a8af"
         ],
-        "series_key": "sec.oklo.diluted_shares.q",
-        "unit": "shares",
-        "value": 176224404.0,
+        "series_key": "sec.oklo.net_income.q",
+        "unit": "USD",
+        "value": -41746000.0,
         "value_text": null
        },
        "led_by": [],
@@ -5421,13 +5426,13 @@
        "is_primary": true,
        "kind": "company",
        "latest": {
-        "as_of": "2026-07-06",
+        "as_of": "2026-09-30",
         "obs_ids": [
-         "08fb17f57e28ec37"
+         "014226a44a87f11d"
         ],
-        "series_key": "circular.terawulf_anthropic.contract_usd.pt",
+        "series_key": "sec.terawulf.revenue.q",
         "unit": "USD",
-        "value": 19000000000.0,
+        "value": 76230000.0,
         "value_text": null
        },
        "led_by": [],
@@ -5785,12 +5790,12 @@
        "grade": "C",
        "id": "epoch_training_power_growth",
        "latest": {
-        "as_of": "2026-10-15",
-        "derived_id": "a5883ff06ea4a1a2",
+        "as_of": "2026-11-05",
+        "derived_id": "6d843fcb2323befa",
         "dims": {
-         "aic": "340.5",
-         "n": "171",
-         "r2": "0.116"
+         "aic": "344.0",
+         "n": "173",
+         "r2": "0.135"
         },
         "obs_ids": [
          "0064d6a330f0ca94",
@@ -5818,6 +5823,7 @@
          "27530e86781b288e",
          "27d7f9fd8896b341",
          "2871a41a075256ee",
+         "29e4ae4f8f7e9230",
          "2b3cc5146659de6b",
          "2c4b837d77b3d596",
          "2c6de7b534e32ca1",
@@ -6003,6 +6009,7 @@
          "f638f77154c70476",
          "f7951bfbd34d9149",
          "f8ad95b861cd846c",
+         "f96fc17593a0f364",
          "fa3994405bd8d64a",
          "fa9b7c84b860c708",
          "fc0df7d399ecbab2",
@@ -6011,11 +6018,11 @@
          "ff96cf7424de5ba4"
         ],
         "unit": "days",
-        "value": 418.9551390503601
+        "value": 394.5568891022072
        },
        "layer_id": "compute_physical",
        "leading_lagging": "leading",
-       "n_observations": 216,
+       "n_observations": 218,
        "name": "Training power draw growth (doubling time)",
        "pending": null,
        "published": true,
@@ -6055,11 +6062,11 @@
        "latest": {
         "as_of": "2026-09-30",
         "obs_ids": [
-         "e24006d396badc63"
+         "8bd42416b10dfd3b"
         ],
-        "series_key": "sec.astera_labs.da.q",
+        "series_key": "sec.astera_labs.revenue.q",
         "unit": "USD",
-        "value": 5100000.0,
+        "value": 584899000.0,
         "value_text": null
        },
        "led_by": [],
@@ -6546,11 +6553,11 @@
        "latest": {
         "as_of": "2026-09-03",
         "obs_ids": [
-         "e91158860ce33ea3"
+         "d143c1b9bd65963e"
         ],
-        "series_key": "sec.micron.da.fy",
+        "series_key": "sec.micron.capex.fy",
         "unit": "USD",
-        "value": 9503000000.0,
+        "value": 30712000000.0,
         "value_text": null
        },
        "led_by": [],
@@ -7094,13 +7101,13 @@
        "is_primary": true,
        "kind": "lab",
        "latest": {
-        "as_of": "2026-09-30",
+        "as_of": "2026-11-30",
         "obs_ids": [
-         "ac8d56fc1831d171"
+         "e1d25cbc5ba9f93a"
         ],
         "series_key": "ramp.anthropic.business_paid_share.m",
         "unit": "share",
-        "value": 0.4377,
+        "value": 0.455514,
         "value_text": null
        },
        "led_by": [],
@@ -7196,11 +7203,11 @@
        "latest": {
         "as_of": "2026-09-30",
         "obs_ids": [
-         "08742bcabe14efea"
+         "0c6b15e786d592b7"
         ],
-        "series_key": "sec.meta.net_income.q",
+        "series_key": "sec.meta.cost_of_revenue.q",
         "unit": "USD",
-        "value": 9860000000.0,
+        "value": 13369000000.0,
         "value_text": null
        },
        "led_by": [],
@@ -7250,13 +7257,13 @@
        "is_primary": true,
        "kind": "lab",
        "latest": {
-        "as_of": "2026-09-30",
+        "as_of": "2026-11-30",
         "obs_ids": [
-         "9ef4459610ec6b01"
+         "140f125f58e6eddf"
         ],
-        "series_key": "ramp.openai.business_paid_share.m",
-        "unit": "share",
-        "value": 0.4063,
+        "series_key": "epoch.openai.revenue_run_rate_usd.pt",
+        "unit": "USD",
+        "value": 50000000000.0,
         "value_text": null
        },
        "led_by": [],
@@ -7302,13 +7309,13 @@
        "is_primary": true,
        "kind": "lab",
        "latest": {
-        "as_of": "2026-09-30",
+        "as_of": "2026-11-30",
         "obs_ids": [
-         "e7193775bec76b91"
+         "7e8e0d364bb1dbb9"
         ],
         "series_key": "ramp.xai.business_paid_share.m",
         "unit": "share",
-        "value": 0.0414,
+        "value": 0.082328,
         "value_text": null
        },
        "led_by": [],
@@ -7354,11 +7361,11 @@
        "latest": {
         "as_of": "2026-09-30",
         "obs_ids": [
-         "1956dd2b78a1c92f"
+         "863f74abe6325878"
         ],
-        "series_key": "sec_seg.googl.cloud.operating_income.q",
+        "series_key": "sec_seg.googl.cloud.revenue.q",
         "unit": "USD",
-        "value": 11121000000.0,
+        "value": 30709000000.0,
         "value_text": null
        },
        "led_by": [],
@@ -7472,7 +7479,7 @@
        "grade": "C",
        "id": "lab_run_rates",
        "latest": {
-        "as_of": "2026-09-30",
+        "as_of": "2026-11-30",
         "dispute_text": "An annualised month reported by the press or the company, not booked or audited revenue, and often sourced to the company itself.",
         "disputed": true,
         "flags": [
@@ -7483,7 +7490,7 @@
         "high": null,
         "low": null,
         "obs_ids": [
-         "fe6b2adb2eebca5a"
+         "140f125f58e6eddf"
         ],
         "series_key": "epoch.openai.revenue_run_rate_usd.pt",
         "subject": "openai",
@@ -7492,13 +7499,16 @@
        },
        "layer_id": "model",
        "leading_lagging": "coincident",
-       "n_observations": 37,
+       "n_observations": 40,
        "name": "Frontier-lab revenue run-rates",
-       "pending": null,
+       "pending": {
+        "new_status": "unclear",
+        "since": "2026-12-12"
+       },
        "published": true,
        "source_cluster": null,
        "spark": {
-        "d": "M1.0,26.0 L6.2,25.7 L11.4,25.6 L16.7,25.5 L21.9,25.4 L27.1,24.9 L32.3,24.8 L37.6,24.7 L42.8,24.2 L48.0,22.6 L53.2,21.9 L58.4,21.6 L63.7,19.5 L68.9,18.7 L74.1,17.5 L79.3,15.8 L84.6,12.3 L89.8,2.0 L95.0,8.9",
+        "d": "M1.0,26.0 L5.9,25.7 L10.9,25.6 L15.8,25.5 L20.8,25.4 L25.7,24.9 L30.7,24.8 L35.6,24.7 L40.6,24.2 L45.5,22.6 L50.5,21.9 L55.4,21.6 L60.4,19.5 L65.3,18.7 L70.3,17.5 L75.2,15.8 L80.2,12.3 L85.1,2.0 L90.1,8.9 L95.0,8.9",
         "end": [
          95.0,
          8.9
@@ -7522,14 +7532,16 @@
        "grade": "C",
        "id": "lab_recoupment_ratio",
        "latest": {
-        "as_of": "2026-09-30",
-        "derived_id": "3d0ae1d53bcb66d9",
+        "as_of": "2026-11-30",
+        "derived_id": "0db7679738e2c58d",
         "dims": {
          "entity": "openai"
         },
         "obs_ids": [
+         "140f125f58e6eddf",
          "15d383db12c87c1e",
          "167d57240d3a4367",
+         "2fd680d7243cc5cb",
          "3225749165d9c18c",
          "3cedc058b3e5c5d9",
          "4c7d05bb7edc95d9",
@@ -7538,24 +7550,23 @@
          "c73ede82ddda7d55",
          "d72e3cf14dacb84a",
          "db8429b333d8fc75",
-         "f7701f1b6ac42494",
-         "fe6b2adb2eebca5a"
+         "f7701f1b6ac42494"
         ],
         "unit": "ratio",
-        "value": 0.27359781121751026
+        "value": 0.2528445006321112
        },
        "layer_id": "model",
        "leading_lagging": "lagging",
-       "n_observations": 30,
+       "n_observations": 32,
        "name": "Lab recoupment ratio",
        "pending": null,
        "published": true,
        "source_cluster": null,
        "spark": {
-        "d": "M1.0,26.0 L6.2,23.0 L11.4,21.9 L16.7,20.8 L21.9,19.3 L27.1,14.1 L32.3,13.3 L37.6,11.8 L42.8,13.0 L48.0,10.1 L53.2,6.8 L58.4,9.8 L63.7,2.0 L68.9,9.2 L74.1,19.5 L79.3,18.6 L84.6,15.9 L89.8,7.7 L95.0,13.1",
+        "d": "M1.0,26.0 L5.9,23.0 L10.9,21.9 L15.8,20.8 L20.8,19.3 L25.7,14.1 L30.7,13.3 L35.6,11.8 L40.6,13.0 L45.5,10.1 L50.5,6.8 L55.4,9.8 L60.4,2.0 L65.3,9.2 L70.3,19.5 L75.2,18.6 L80.2,15.9 L85.1,7.7 L90.1,13.1 L95.0,14.2",
         "end": [
          95.0,
-         13.1
+         14.2
         ]
        },
        "stale_as_of": null,
@@ -7575,46 +7586,46 @@
        "grade": "B",
        "id": "lab_hhi",
        "latest": {
-        "as_of": "2026-11-03",
-        "derived_id": "65b6b0df85d4015b",
+        "as_of": "2026-12-11",
+        "derived_id": "7ef2f8110f694f1b",
         "dims": {},
         "obs_ids": [
-         "399ed286152c1dce",
-         "4e8dceb93f0bc058",
-         "4e9a3709de15c813",
-         "51734c3e03cbaaa5",
-         "54ecdc0b81ab3180",
-         "5c1352c89229193b",
-         "62675dbf435589aa",
-         "6bb7769c28395090",
-         "6e7e1b9026b9086f",
-         "7f3b11b25adbe508",
-         "884170ce46f6eca5",
-         "9dce51ce5f7eda7c",
-         "a367fc1cfad6349a",
-         "bb24427ddc32cc75",
-         "c433acd794add4d4",
-         "cdc348ad4849dab0",
-         "e017972b19459f1b",
-         "f18ba6e76cea5f33",
-         "f323994684220b07",
-         "f7eae44aa07b8738"
+         "0da91619430dc618",
+         "1375a5c49251c2fb",
+         "25e2c4a78b6d3bd4",
+         "29b7b3374e48401f",
+         "48fbce66122b9d38",
+         "507dd97b218043af",
+         "5ec70a08ed26ce24",
+         "752e7bfe41162818",
+         "7f216fe623c3c25f",
+         "aaebd067663248a8",
+         "b93aea0b8f5d079c",
+         "c22fb777297fd09b",
+         "c740eafc351b8c27",
+         "cb579d9ccf1dba6d",
+         "e0de23625f10950a",
+         "e423f54cbc19d870",
+         "ef0b8e238f359c73",
+         "f655521cea81cc32",
+         "f670ea49c9e48e4f",
+         "fb4c29ce24b69a89"
         ],
         "unit": "index",
-        "value": 0.2431766666771371
+        "value": 0.2541663733043937
        },
        "layer_id": "model",
        "leading_lagging": "leading",
-       "n_observations": 178,
+       "n_observations": 198,
        "name": "Lab concentration of routed tokens (OpenRouter, HHI)",
        "pending": null,
        "published": true,
        "source_cluster": null,
        "spark": {
-        "d": "M1.0,24.3 L12.8,21.9 L24.5,26.0 L36.2,19.3 L48.0,17.4 L59.8,20.9 L71.5,6.3 L83.2,2.0 L95.0,3.0",
+        "d": "M1.0,24.4 L11.4,22.2 L21.9,26.0 L32.3,19.8 L42.8,18.0 L53.2,21.3 L63.7,7.7 L74.1,3.7 L84.6,4.6 L95.0,2.0",
         "end": [
          95.0,
-         3.0
+         2.0
         ]
        },
        "stale_as_of": null,
@@ -7721,6 +7732,7 @@
          "0f018dc232d72b50",
          "10244490f9d1100b",
          "14dda4d0440463e4",
+         "154370a3def031f8",
          "15d383db12c87c1e",
          "167d57240d3a4367",
          "16f0a1e3854d7fd5",
@@ -7730,9 +7742,11 @@
          "24b4e507d42ec9ee",
          "2b656fc8a505803f",
          "3226577938a47306",
+         "3c327a093aed3153",
          "3f061ba264a956f6",
          "47b76048c1b6cf5e",
          "4ee36a381bf7a709",
+         "575bc8a3219f9e63",
          "5c1da6ded664831e",
          "6e6de84505879d69",
          "6f8dbf39287bb9e2",
@@ -7747,6 +7761,8 @@
          "af65b9353f234959",
          "b7d9538106428868",
          "b9f6baac65b794c6",
+         "c36267702e45b2fd",
+         "c93028701eca298e",
          "cf7378d5379c3292",
          "d371a1eb77f02109",
          "d63ceef65148616b",
@@ -7757,17 +7773,17 @@
          "f9892f565c2ac054"
         ],
         "unit": "share",
-        "value": 0.9122368542420636
+        "value": 0.8900734869845635
        },
        "layer_id": "model",
        "leading_lagging": "leading",
-       "n_observations": 117,
+       "n_observations": 125,
        "name": "Frontier labs' share of tracked venture dollars",
        "pending": null,
        "published": true,
        "source_cluster": null,
        "spark": {
-        "d": "M1.0,2.0 L7.7,5.8 L14.4,5.8 L21.1,9.6 L27.9,25.4 L34.6,24.9 L41.3,26.0 L48.0,16.1 L54.7,11.1 L61.4,9.3 L68.1,9.2 L74.9,8.5 L81.6,5.3 L88.3,6.9 L95.0,9.6",
+        "d": "M1.0,2.0 L7.7,6.2 L14.4,6.2 L21.1,8.9 L27.9,26.0 L34.6,23.2 L41.3,24.8 L48.0,15.5 L54.7,9.6 L61.4,8.2 L68.1,7.6 L74.9,7.5 L81.6,5.1 L88.3,6.7 L95.0,9.6",
         "end": [
          95.0,
          9.6
@@ -7790,38 +7806,40 @@
        "grade": "C",
        "id": "lab_valuation_to_run_rate",
        "latest": {
-        "as_of": "2026-10-22",
-        "derived_id": "dc1ea34c4253f00d",
+        "as_of": "2026-11-19",
+        "derived_id": "0125fee135872262",
         "dims": {},
         "obs_ids": [
          "0b7cf79ef47e688e",
          "0f5c74f37c8cf1bc",
-         "2cac0c7becbe5a81",
          "2d0db56e4afa2e1e",
-         "509992bfb6dccad2",
+         "4ceef015b35fa8ea",
+         "60675c219f5d7d52",
          "648397cf9bb2ea70",
-         "76d9d169a90543e5",
+         "64b72f9ca07b7796",
+         "7843169e956efb88",
          "87dd71d5670d0873",
+         "8f97b8131e24fa4a",
          "b7dae3087b70126a",
          "be965222ccbf4054",
          "c570043212eff33f",
          "fe6b2adb2eebca5a"
         ],
         "unit": "ratio",
-        "value": 16.282244556113902
+        "value": 21.349706744868037
        },
        "layer_id": "model",
        "leading_lagging": "leading",
-       "n_observations": 61,
+       "n_observations": 72,
        "name": "Frontier lab valuation to run-rate multiple",
        "pending": null,
        "published": true,
        "source_cluster": null,
        "spark": {
-        "d": "M1.0,21.9 L5.1,22.4 L9.2,22.4 L13.3,22.4 L17.3,22.4 L21.4,8.6 L25.5,2.2 L29.6,12.0 L33.7,2.0 L37.8,11.3 L41.9,18.2 L46.0,13.9 L50.0,13.6 L54.1,21.3 L58.2,21.2 L62.3,19.9 L66.4,10.2 L70.5,15.1 L74.6,19.3 L78.7,19.3 L82.7,18.1 L86.8,18.1 L90.9,23.9 L95.0,26.0",
+        "d": "M1.0,2.2 L5.1,11.9 L9.2,2.0 L13.3,11.1 L17.3,17.9 L21.4,13.7 L25.5,13.4 L29.6,22.6 L33.7,21.0 L37.8,20.9 L41.9,19.6 L46.0,19.6 L50.0,10.1 L54.1,14.9 L58.2,19.1 L62.3,19.1 L66.4,18.9 L70.5,17.7 L74.6,17.7 L78.7,18.5 L82.7,23.4 L86.8,26.0 L90.9,24.9 L95.0,22.3",
         "end": [
          95.0,
-         26.0
+         22.3
         ]
        },
        "stale_as_of": null,
@@ -8008,43 +8026,43 @@
        "grade": "B",
        "id": "model_token_concentration",
        "latest": {
-        "as_of": "2026-11-03",
-        "derived_id": "9aa89c12b5808bd9",
+        "as_of": "2026-12-11",
+        "derived_id": "6a4b884000966f5e",
         "dims": {},
         "obs_ids": [
-         "399ed286152c1dce",
-         "4e8dceb93f0bc058",
-         "4e9a3709de15c813",
-         "51734c3e03cbaaa5",
-         "54ecdc0b81ab3180",
-         "5c1352c89229193b",
-         "62675dbf435589aa",
-         "6bb7769c28395090",
-         "6e7e1b9026b9086f",
-         "7f3b11b25adbe508",
-         "884170ce46f6eca5",
-         "9dce51ce5f7eda7c",
-         "a367fc1cfad6349a",
-         "bb24427ddc32cc75",
-         "c433acd794add4d4",
-         "cdc348ad4849dab0",
-         "e017972b19459f1b",
-         "f18ba6e76cea5f33",
-         "f323994684220b07",
-         "f7eae44aa07b8738"
+         "0da91619430dc618",
+         "1375a5c49251c2fb",
+         "25e2c4a78b6d3bd4",
+         "29b7b3374e48401f",
+         "48fbce66122b9d38",
+         "507dd97b218043af",
+         "5ec70a08ed26ce24",
+         "752e7bfe41162818",
+         "7f216fe623c3c25f",
+         "aaebd067663248a8",
+         "b93aea0b8f5d079c",
+         "c22fb777297fd09b",
+         "c740eafc351b8c27",
+         "cb579d9ccf1dba6d",
+         "e0de23625f10950a",
+         "e423f54cbc19d870",
+         "ef0b8e238f359c73",
+         "f655521cea81cc32",
+         "f670ea49c9e48e4f",
+         "fb4c29ce24b69a89"
         ],
         "unit": "index",
-        "value": 0.144858228797143
+        "value": 0.1864848226609884
        },
        "layer_id": "model",
        "leading_lagging": "coincident",
-       "n_observations": 178,
+       "n_observations": 198,
        "name": "Model-layer token concentration on OpenRouter (HHI, top table)",
        "pending": null,
        "published": true,
        "source_cluster": null,
        "spark": {
-        "d": "M1.0,21.0 L12.8,26.0 L24.5,25.1 L36.2,4.3 L48.0,6.4 L59.8,18.8 L71.5,17.8 L83.2,7.3 L95.0,2.0",
+        "d": "M1.0,23.1 L11.4,26.0 L21.9,25.5 L32.3,13.7 L42.8,14.9 L53.2,21.9 L63.7,21.3 L74.1,15.4 L84.6,12.4 L95.0,2.0",
         "end": [
          95.0,
          2.0
@@ -10967,9 +10985,9 @@
        "latest": {
         "as_of": "2023-01-13",
         "obs_ids": [
-         "5c9e78d4ed79b299"
+         "29f5546cdf12d6ba"
         ],
-        "series_key": "formd.luma.amount_sold_usd.pt",
+        "series_key": "formd.luma.offering_amount_usd.pt",
         "unit": "USD",
         "value": 25534227.0,
         "value_text": null
@@ -11016,9 +11034,9 @@
        "latest": {
         "as_of": "2024-03-29",
         "obs_ids": [
-         "ed9701c353c9314a"
+         "e7ee0da36fc82e1e"
         ],
-        "series_key": "formd.magic.offering_amount_usd.pt",
+        "series_key": "formd.magic.amount_sold_usd.pt",
         "unit": "USD",
         "value": 320749651.0,
         "value_text": null
@@ -11254,13 +11272,13 @@
        "is_primary": true,
        "kind": "lab",
        "latest": {
-        "as_of": "2026-09-30",
+        "as_of": "2026-11-30",
         "obs_ids": [
-         "b1bc3097a5a8e843"
+         "147a4a5afa8d5ddf"
         ],
         "series_key": "ramp.mistral.business_paid_share.m",
         "unit": "share",
-        "value": 0.0019,
+        "value": 0.002399,
         "value_text": null
        },
        "led_by": [],
@@ -13702,13 +13720,13 @@
        "is_primary": false,
        "kind": "lab",
        "latest": {
-        "as_of": "2026-10-22",
+        "as_of": "2026-11-30",
         "obs_ids": [
-         "2d0db56e4afa2e1e"
+         "7031856f9223e87d"
         ],
-        "series_key": "epoch.deepseek.post_money_usd.pt",
-        "unit": "USD",
-        "value": 90000000000.0,
+        "series_key": "ramp.deepseek.business_paid_share.m",
+        "unit": "share",
+        "value": 0.001977,
         "value_text": null
        },
        "led_by": [],
@@ -14199,13 +14217,13 @@
        "is_primary": true,
        "kind": "lab",
        "latest": {
-        "as_of": "2026-10-22",
+        "as_of": "2026-11-30",
         "obs_ids": [
-         "2d0db56e4afa2e1e"
+         "7031856f9223e87d"
         ],
-        "series_key": "epoch.deepseek.post_money_usd.pt",
-        "unit": "USD",
-        "value": 90000000000.0,
+        "series_key": "ramp.deepseek.business_paid_share.m",
+        "unit": "share",
+        "value": 0.001977,
         "value_text": null
        },
        "led_by": [],
@@ -14462,31 +14480,29 @@
        "grade": "A",
        "id": "open_vs_closed_gap",
        "latest": {
-        "as_of": "2026-10-17",
-        "derived_id": "45a5a32bdc573750",
+        "as_of": "2026-12-01",
+        "derived_id": "b414721c63957534",
         "dims": {},
         "obs_ids": [
-         "0e8ab4eb034527cc",
-         "e893705983d50aa2"
+         "05ca1f507aaf4ea1",
+         "4fab22a934d7afe1",
+         "e39810de2c8f2258"
         ],
         "unit": "index",
-        "value": 10.22999999999999
+        "value": 11.419999999999987
        },
        "layer_id": "model",
        "leading_lagging": "leading",
-       "n_observations": 149,
+       "n_observations": 156,
        "name": "Open-weights gap to the closed frontier (ECI points)",
-       "pending": {
-        "new_status": "stable",
-        "since": "2026-10-31"
-       },
+       "pending": null,
        "published": true,
        "source_cluster": null,
        "spark": {
-        "d": "M1.0,12.1 L5.1,3.2 L9.2,3.2 L13.3,9.0 L17.3,9.0 L21.4,12.9 L25.5,12.9 L29.6,2.0 L33.7,2.0 L37.8,2.0 L41.9,2.0 L46.0,2.0 L50.0,5.3 L54.1,5.3 L58.2,26.0 L62.3,21.5 L66.4,21.5 L70.5,21.5 L74.6,21.5 L78.7,6.4 L82.7,6.4 L86.8,6.4 L90.9,6.4 L95.0,8.0",
+        "d": "M1.0,15.1 L5.1,15.1 L9.2,6.0 L13.3,6.0 L17.3,6.0 L21.4,6.0 L25.5,2.0 L29.6,6.6 L33.7,6.6 L37.8,26.0 L41.9,24.5 L46.0,24.5 L50.0,24.5 L54.1,24.5 L58.2,8.7 L62.3,8.7 L66.4,8.7 L70.5,8.7 L74.6,10.3 L78.7,17.9 L82.7,17.9 L86.8,17.9 L90.9,3.9 L95.0,3.9",
         "end": [
          95.0,
-         8.0
+         3.9
         ]
        },
        "stale_as_of": null,
@@ -14507,29 +14523,29 @@
        "grade": "A",
        "id": "open_weights_lag_months",
        "latest": {
-        "as_of": "2026-10-26",
-        "derived_id": "b4ae4bc6315f51a4",
+        "as_of": "2026-12-08",
+        "derived_id": "79a120d282ea333d",
         "dims": {},
         "obs_ids": [
-         "0e8ab4eb034527cc",
-         "4a930fa62232fa4f",
-         "edc6cdd8e59564df"
+         "14bdd11f3ee230ec",
+         "4fab22a934d7afe1",
+         "709c2f55a302c30c"
         ],
         "unit": "months",
-        "value": 7.720105124835742
+        "value": 7.522996057818659
        },
        "layer_id": "model",
        "leading_lagging": "leading",
-       "n_observations": 35,
+       "n_observations": 40,
        "name": "Open-weights lag behind the closed frontier (months)",
        "pending": null,
        "published": true,
        "source_cluster": null,
        "spark": {
-        "d": "M1.0,14.5 L5.1,12.3 L9.2,4.9 L13.3,4.9 L17.3,3.8 L21.4,2.0 L25.5,23.9 L29.6,20.5 L33.7,22.7 L37.8,21.9 L41.9,26.0 L46.0,20.4 L50.0,18.6 L54.1,21.3 L58.2,18.4 L62.3,16.2 L66.4,14.8 L70.5,18.0 L74.6,14.0 L78.7,19.2 L82.7,15.9 L86.8,20.3 L90.9,14.9 L95.0,14.4",
+        "d": "M1.0,13.0 L5.1,2.1 L9.2,2.0 L13.3,19.5 L17.3,23.6 L21.4,22.4 L25.5,18.3 L29.6,16.8 L33.7,21.4 L37.8,26.0 L41.9,17.6 L46.0,14.7 L50.0,20.6 L54.1,17.4 L58.2,14.9 L62.3,13.2 L66.4,16.9 L70.5,16.3 L74.6,18.2 L78.7,16.0 L82.7,19.5 L86.8,13.4 L90.9,16.3 L95.0,13.2",
         "end": [
          95.0,
-         14.4
+         13.2
         ]
        },
        "stale_as_of": null,
@@ -15198,9 +15214,9 @@
        "latest": {
         "as_of": "2023-04-25",
         "obs_ids": [
-         "44b8d5d6ebaa1e08"
+         "212ec38668e5c65d"
         ],
-        "series_key": "formd.prolific.amount_sold_usd.pt",
+        "series_key": "formd.prolific.offering_amount_usd.pt",
         "unit": "USD",
         "value": 16639954.0,
         "value_text": null
@@ -16962,7 +16978,7 @@
          2.0
         ]
        },
-       "stale_as_of": null,
+       "stale_as_of": "2026-05-27",
        "stale_reason": null,
        "status": "emerging",
        "unit": "rung",
@@ -16980,8 +16996,8 @@
        "grade": "D",
        "id": "cl_lab_release_claims",
        "latest": {
-        "as_of": "2026-11-04",
-        "derived_id": "f9d3ae1b0943f5c6",
+        "as_of": "2026-12-12",
+        "derived_id": "f00d30d4ed2db16f",
         "dims": {},
         "obs_ids": [
          "0bdf1920b1feb93e",
@@ -18892,11 +18908,11 @@
        "latest": {
         "as_of": "2026-09-26",
         "obs_ids": [
-         "e58483bf0badce0a"
+         "ae33b1d2a5c7d840"
         ],
-        "series_key": "sec.apple.cost_of_revenue.fy",
-        "unit": "USD",
-        "value": 245232000000.0,
+        "series_key": "sec.apple.diluted_shares.fy",
+        "unit": "shares",
+        "value": 14720306000.0,
         "value_text": null
        },
        "led_by": [],
@@ -25260,11 +25276,11 @@
        "latest": {
         "as_of": "2026-09-30",
         "obs_ids": [
-         "d177550c1b9cb626"
+         "8f92d6da146911db"
         ],
-        "series_key": "sec.palantir.diluted_shares.q",
-        "unit": "shares",
-        "value": 2573926000.0,
+        "series_key": "sec.palantir.revenue.q",
+        "unit": "USD",
+        "value": 2313411000.0,
         "value_text": null
        },
        "led_by": [],
@@ -28364,9 +28380,9 @@
        "latest": {
         "as_of": "2024-03-29",
         "obs_ids": [
-         "ed9701c353c9314a"
+         "e7ee0da36fc82e1e"
         ],
-        "series_key": "formd.magic.offering_amount_usd.pt",
+        "series_key": "formd.magic.amount_sold_usd.pt",
         "unit": "USD",
         "value": 320749651.0,
         "value_text": null
@@ -29311,9 +29327,9 @@
        "latest": {
         "as_of": "2026-05-15",
         "obs_ids": [
-         "024bd2e50b64b129"
+         "7308d902b04b066b"
         ],
-        "series_key": "formd.exa.amount_sold_usd.pt",
+        "series_key": "formd.exa.offering_amount_usd.pt",
         "unit": "USD",
         "value": 247488419.0,
         "value_text": null
@@ -29712,13 +29728,13 @@
        "is_primary": true,
        "kind": "company",
        "latest": {
-        "as_of": "2026-09-15",
+        "as_of": "2026-10-20",
         "obs_ids": [
-         "c6173abc3f231905"
+         "e3c8ff2e5fc399ae"
         ],
-        "series_key": "runtimewire.legora.arr_usd.pt",
+        "series_key": "formd.legora.offering_amount_usd.pt",
         "unit": "USD",
-        "value": 200000000.0,
+        "value": 550000000.0,
         "value_text": null
        },
        "led_by": [
@@ -31010,7 +31026,7 @@
        "published": true,
        "source_cluster": null,
        "spark": null,
-       "stale_as_of": null,
+       "stale_as_of": "2026-05-26",
        "stale_reason": null,
        "status": "emerging",
        "unit": "share",
@@ -35747,12 +35763,12 @@
        "latest": {
         "as_of": "2026-04-08",
         "obs_ids": [
-         "888a81ca057613c4"
+         "48bb21d19d0ab19b"
         ],
-        "series_key": "rollup_acq.archipel.prospective_finance.pt",
+        "series_key": "rollup_acq.archipel.l_a_conseil_audit.pt",
         "unit": "text",
         "value": null,
-        "value_text": "acquired Prospective & Finance (accounting firm, France)"
+        "value_text": "acquired L&A Conseil & Audit (accounting and audit firm, France)"
        },
        "led_by": [],
        "memberships": [
