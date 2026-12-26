@@ -6,14 +6,14 @@
  "band_input": "fred.us_workers.hours_assisted_share.q",
  "band_rationale": "Normal = single-digit share of hours in year three (PCs and the internet were here at the same age); fast = more than 20% of hours assisted.",
  "band_value": {
-  "as_of": "2026-09-30",
+  "as_of": "2026-12-31",
   "high": null,
   "low": null,
   "obs_ids": [
-   "22c81993fd929353"
+   "fe1fd56c753756ce"
   ],
   "unit": "share",
-  "value": 0.053125175000000004
+  "value": 0.047070780045999995
  },
  "bucket_id": "early_adoption",
  "cadence_expected": "quarterly",
@@ -39,9 +39,9 @@
    "total": 1
   },
   "line": false,
-  "n_drawn": 8,
+  "n_drawn": 9,
   "needs": null,
-  "partial": false,
+  "partial": true,
   "stamps": [
    "reported"
   ],
@@ -50,17 +50,17 @@
     {
      "label": "Jul 2025",
      "minor": false,
-     "x": 29.73
+     "x": 26.36
     },
     {
      "label": "2026",
      "minor": false,
-     "x": 56.95
+     "x": 50.13
     },
     {
      "label": "Jul",
      "minor": false,
-     "x": 83.73
+     "x": 73.51
     }
    ]
   },
@@ -112,7 +112,7 @@
  "confidence_basis": {
   "best_tier": 6,
   "grade": "B",
-  "n_observations": 8,
+  "n_observations": 9,
   "sources": [
    "FRED (Federal Reserve Economic Data)"
   ],
@@ -156,24 +156,24 @@
  "grade": "B",
  "id": "bbd_work_hours_assisted",
  "latest": {
-  "as_of": "2026-09-30",
+  "as_of": "2026-12-31",
   "disputed": false,
   "grade": "B",
   "high": null,
   "low": null,
   "obs_ids": [
-   "22c81993fd929353"
+   "fe1fd56c753756ce"
   ],
   "series_key": "fred.us_workers.hours_assisted_share.q",
   "subject": "us_workers",
   "unit": "share",
-  "value": 0.053125175000000004
+  "value": 0.047070780045999995
  },
  "layer_id": "adopters",
  "leading_lagging": "coincident",
  "metric": null,
  "metric_dims": {},
- "n_observations": 8,
+ "n_observations": 9,
  "name": "Share of work hours assisted by generative AI",
  "normal_band": {
   "hi": 0.09,
@@ -197,7 +197,7 @@
    "subject": "us_workers",
    "unit": "share",
    "value": 0.041045944545999996,
-   "x": 2.81,
+   "x": 2.84,
    "y": 83.58
   },
   {
@@ -215,7 +215,7 @@
    "subject": "us_workers",
    "unit": "share",
    "value": 0.046802119542,
-   "x": 16.12,
+   "x": 14.47,
    "y": 81.28
   },
   {
@@ -233,7 +233,7 @@
    "subject": "us_workers",
    "unit": "share",
    "value": 0.049122605571,
-   "x": 29.59,
+   "x": 26.23,
    "y": 80.35
   },
   {
@@ -251,7 +251,7 @@
    "subject": "us_workers",
    "unit": "share",
    "value": 0.05732618322000001,
-   "x": 43.2,
+   "x": 38.11,
    "y": 77.07
   },
   {
@@ -269,7 +269,7 @@
    "subject": "us_workers",
    "unit": "share",
    "value": 0.055925535261,
-   "x": 56.8,
+   "x": 50.0,
    "y": 77.63
   },
   {
@@ -287,7 +287,7 @@
    "subject": "us_workers",
    "unit": "share",
    "value": 0.059681858928,
-   "x": 70.12,
+   "x": 61.63,
    "y": 76.13
   },
   {
@@ -305,7 +305,7 @@
    "subject": "us_workers",
    "unit": "share",
    "value": 0.06271653677,
-   "x": 83.58,
+   "x": 73.39,
    "y": 74.91
   },
   {
@@ -323,8 +323,27 @@
    "subject": "us_workers",
    "unit": "share",
    "value": 0.053125175000000004,
-   "x": 97.19,
+   "x": 85.27,
    "y": 78.75
+  },
+  {
+   "as_of": "2026-12-31",
+   "disputed": false,
+   "grade": "B",
+   "high": null,
+   "href": "/series/fred.us_workers.hours_assisted_share.q#fe1fd56c753756ce",
+   "low": null,
+   "obs_ids": [
+    "fe1fd56c753756ce"
+   ],
+   "partial": true,
+   "series_key": "fred.us_workers.hours_assisted_share.q",
+   "stamp": "reported",
+   "subject": "us_workers",
+   "unit": "share",
+   "value": 0.047070780045999995,
+   "x": 97.16,
+   "y": 81.17
   }
  ],
  "prediction_rows": [
@@ -478,6 +497,20 @@
      "subject": "us_workers",
      "unit": "share",
      "value": 0.053125175000000004
+    },
+    {
+     "as_of": "2026-12-31",
+     "disputed": false,
+     "grade": "B",
+     "high": null,
+     "low": null,
+     "obs_ids": [
+      "fe1fd56c753756ce"
+     ],
+     "series_key": "fred.us_workers.hours_assisted_share.q",
+     "subject": "us_workers",
+     "unit": "share",
+     "value": 0.047070780045999995
     }
    ],
    "series_key": "fred.us_workers.hours_assisted_share.q"
@@ -491,10 +524,10 @@
   "fred"
  ],
  "spark": {
-  "d": "M1.0,26.0 L14.4,19.6 L27.9,17.1 L41.3,8.0 L54.7,9.5 L68.1,5.4 L81.6,2.0 L95.0,12.6",
+  "d": "M1.0,26.0 L12.8,19.6 L24.5,17.1 L36.2,8.0 L48.0,9.5 L59.8,5.4 L71.5,2.0 L83.2,12.6 L95.0,19.3",
   "end": [
    95.0,
-   12.6
+   19.3
   ]
  },
  "stale_as_of": null,
